@@ -1,0 +1,6 @@
+## Interface: 30300
+## Title: AvoidanceCounter
+## Notes: Tracks dodge, parry, block, and miss events in combat.
+## Author: Gemini
+## SavedVariables: AvoidanceDB, AvoidanceHistoryDB, AvoidanceATH_DB
+AvoidanceCounter.lua
